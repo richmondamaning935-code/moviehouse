@@ -1,0 +1,7 @@
+{
+  "appId": "com.moviehouse.app",
+  "appName": "Moviehouse",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "backgroundColor": "#101118"
+}
